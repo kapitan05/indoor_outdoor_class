@@ -1,0 +1,22 @@
+[project]
+name = "indoor-outdoor-class"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "transformers>=4.37.0",
+    "datasets>=2.17.0",
+    "pillow>=10.2.0",
+    "tqdm>=4.66.0"
+]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"] # Flake8, Pyflakes, isort
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
